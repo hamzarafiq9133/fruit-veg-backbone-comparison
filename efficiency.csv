@@ -1,0 +1,6 @@
+model,total_params_M,weights_MB,tflite_MB,gpu_ms_per_img,cpu_ms_per_img
+mnv2_flip,2.29,9.2,9.0,6.1,55.2
+mnv2_flip_ft,2.29,9.2,9.0,7.0,45.6
+mnv3l_flip,3.02,12.1,12.0,7.1,44.9
+effb0_flip,4.09,16.3,16.2,9.0,66.6
+resnet50v2_flip,23.62,94.5,94.3,9.2,136.5
